@@ -42,7 +42,6 @@ function showDetails(elem){
             div.innerHTML=`<p><strong>${elem[key]}</strong></p>`
             description.appendChild(div)
             isFirst=true
-
         }
     }
 }
