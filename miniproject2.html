@@ -1,0 +1,50 @@
+<body>
+    <title>
+        Course Browser
+    </title>
+    <head>
+        <link rel='stylesheet' href="mp2style.css">
+    </head>
+    <h1 align="center">
+        <b>Course Browser</b>
+    </h1>
+    <h2>
+        <p>Upload JSON File</p>
+        <input type="file" id="fileInput" accept=".json">
+    </h2>
+    <h3>
+        <p>
+            <b>Department: </b>
+            <select name="dptSelect" id="dptSelect">
+                <option value="">All Departments</option>
+            </select>
+            <b>Level: </b>
+            <select name="lvSelect" id="lvSelect">
+                <option value="">All Levels</option>
+
+            </select>
+            <b>Instructor: </b>
+            <select name="profSelect" id="profSelect">
+                <option value="">Any Professor</option>
+            </select>
+            <b>Credits: </b>
+            <select name="credSelect" id="credSelect">
+                <option value="">Any Credits</option>
+            </select>
+            <b>Sort By: </b>
+            <select name="sortBy" id="sortBy">
+                <option value="">None</option>
+            </select>
+        </p>
+    </h3>
+    <div class="container">
+        <div class="main scroll-box">
+            <ul class="scroll-list" id="courseList">
+            </ul>
+        </div>
+        <div class="sidebar" id="info">
+            <p>Information on Courses Will be Displayed Here.</p>
+        </div>
+    </div>
+</body>
+<script src="./mp2scripts.js"></script>

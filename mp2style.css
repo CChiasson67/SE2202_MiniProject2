@@ -1,0 +1,38 @@
+body{
+    font-family:'Times New Roman', Times, serif;
+    background-color: ghostwhite;
+    color:darkviolet
+}
+.container {
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+.main {
+    flex:1;
+}
+.boxed-list li{
+    border:darkviolet 3px solid;
+    padding: 15px;
+    margin: 5px;
+    border-radius: 5px;
+    list-style-type: none;
+    background-color:snow;
+    width: 75%
+}
+.boxed-list li:hover{
+    background-color:lightgrey
+}
+.sidebar{
+    flex:2;
+    padding:20px;
+    border:darkviolet 3px solid;
+    border-radius:5px;
+}
+.scroll-list{
+    max-height:400px;
+    overflow-y:auto;
+    border:solid darkviolet 3px;
+    padding:2px;
+    border-radius:5px;
+}
